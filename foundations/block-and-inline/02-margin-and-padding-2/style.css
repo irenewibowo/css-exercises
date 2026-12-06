@@ -1,3 +1,6 @@
+* {
+  font-size: 16px;
+}
 body {
   background: gray;
   font-family: sans-serif;
@@ -13,8 +16,17 @@ body {
 .content,
 .button-container {
   background: dodgerblue;
+  padding: 10px;
+}
+
+.button-container {
+  margin: 15px auto;
+  text-align: center;
+
 }
 
 button {
   background: white;
+  display: block;
+  margin: auto;
 }
