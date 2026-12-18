@@ -19,3 +19,6 @@ As with the last example, this one needs to be flexible in the middle, with item
 - Items are arranged horizontally as seen in the outcome image.
 - There is 16px between each item on both sides of the header.
 - flex is used to arrange everything.
+
+-------------------
+Didn't follow the Solution to the T, but was able to arrange to match the desired outcome. A pretty good attempt if I have to say so myself. :)
